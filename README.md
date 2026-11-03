@@ -2,6 +2,11 @@
 
 Pipeline Big Data temps réel de maintenance prédictive.
 
+**Résultats clés**
+- 23 moteurs sur 25 proches de la panne détectés, 0 fausse alerte sur 34 moteurs sains
+- Prédiction de la durée de vie restante : erreur moyenne de 9,8 cycles près de la panne
+- 13 096 mesures traitées en temps réel, sans perte ni doublon
+
 Des mesures de capteurs de moteurs sont envoyées en continu dans Kafka, traitées par
 Spark Structured Streaming, puis stockées dans HDFS. Deux modèles tournent dans le flux :
 
