@@ -85,7 +85,7 @@ Micro-lots Spark toutes les 10 secondes (latence de l'ordre de 10 s, non mesuré
 ## Limites
 
 - **Données simulées** : le dataset est une simulation NASA de moteurs d'avion, rejouée en flux par un producer.
-  Il n'y a ni vrais capteurs ni matériel ferroviaire ; le pipeline reste identique avec une vraie source.
+  Il n'y a ni vrais capteurs ni matériel, le pipeline reste identique avec une vraie source.
 - **Peu de moteurs pour évaluer** : 20 moteurs de test dans le notebook, 33 dans le pipeline.
   Les erreurs (9,8 à 12,5 cycles) varient selon les moteurs choisis et sont à lire comme des ordres de grandeur.
 - **Une seule condition de fonctionnement** : le sous-ensemble FD001 n'en a qu'une. Les sous-ensembles FD002 et FD004
